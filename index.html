@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prodigy Task 2 - Modern Stopwatch</title>
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="stopwatch-container">
+      <h1><i class="fa-solid fa-stopwatch"></i> Stop<span>watch</span></h1>
+
+      <div class="display">
+        <span id="minutes">00</span>:<span id="seconds">00</span>:<span
+          id="milliseconds"
+          >00</span
+        >
+      </div>
+
+      <div class="controls">
+        <button id="startBtn" onclick="start()" title="Start">
+          <i class="fa-solid fa-play"></i>
+        </button>
+        <button id="pauseBtn" onclick="pause()" title="Pause">
+          <i class="fa-solid fa-pause"></i>
+        </button>
+        <button id="resetBtn" onclick="reset()" title="Reset">
+          <i class="fa-solid fa-rotate-right"></i>
+        </button>
+        <button id="lapBtn" onclick="lap()" title="Lap">
+          <i class="fa-solid fa-flag"></i>
+        </button>
+      </div>
+
+      <ul id="lapsList" class="laps">
+        <!-- Laps will appear here -->
+      </ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
